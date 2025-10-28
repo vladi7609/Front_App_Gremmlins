@@ -1,0 +1,2 @@
+rootProject.name = 'GremlinsApp'
+include ':app'
